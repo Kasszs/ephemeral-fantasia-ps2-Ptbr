@@ -7,9 +7,9 @@ Patch de tradução em formato **xdelta** para o jogo **Ephemeral Fantasia** (Pl
 ## 📦 Arquivo do Patch
 
 * **Nome do arquivo:** `Ephemeral_Fantasia_PTBR_Beta_v0.9.xdelta`
-* **Tamanho do patch:** `1.283.824 bytes` (~1,22 MB)
-* **MD5:** `CC57640306F74668D720979BEFE3BA4F`
-* **SHA-1:** `E592AC9EC600D76F32A3945BD8BDBFBD6D695328`
+* **Tamanho do patch:** `1.452.295 bytes` (~1,38 MB)
+* **MD5:** `41736ECD56EF29BC7B90A028FFAD78BB`
+* **SHA-1:** `A4596954992EA873DD428E0169225D48B2C04D83`
 
 ---
 
@@ -22,8 +22,8 @@ Este patch foi gerado e deve ser aplicado **exclusivamente** sobre a cópia limp
 | **Jogo / Região** | Ephemeral Fantasia (USA) | Ephemeral Fantasia (USA) [PT-BR Beta v0.9] |
 | **Serial** | `SLUS-20169` | `SLUS-20169` |
 | **Tamanho exato** | `1.491.238.912 bytes` | `1.491.238.912 bytes` |
-| **MD5** | `7EC41E4F8F7E6CD21E2D7C19649311EB` | `3E0D6BDE60FEB137141EFD515E8AB8B9` |
-| **SHA-1** | `EE5918098409678017F34879B0519CD5A65AA766` | `7AB05607B711DCDC8B4C21D31498CFE9535DD2FC` |
+| **MD5** | `7EC41E4F8F7E6CD21E2D7C19649311EB` | `7C4A31FD5B7F07DF9BED76E7EF74C21A` |
+| **SHA-1** | `EE5918098409678017F34879B0519CD5A65AA766` | `2B32BA855654DBEA98D7F8B65F55E03B1BBA63F7` |
 
 > ⚠️ **Atenção:** Se o hash da sua ISO original for diferente do listado acima, o aplicador acusará erro de soma de verificação (checksum mismatch) ou gerará uma imagem corrompida.
 
