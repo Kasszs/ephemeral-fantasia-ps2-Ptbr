@@ -62,7 +62,7 @@ Para detalhes sobre os personagens e vocabulário da ilha, consulte o [**Guia de
 
 Caso você queira apenas jogar sem precisar compilar o projeto:
 
-1. Baixe o patch `Ephemeral_Fantasia_PTBR_Beta_v0.9.xdelta` localizado na pasta [`releases/`](releases/).
+1. Baixe o patch `Ephemeral_Fantasia_PTBR_Beta_v0.9.1.xdelta` localizado na pasta [`releases/`](releases/).
 2. Abra o aplicativo **xdeltaUI** (ou **Delta Patcher**).
 3. Selecione o patch `.xdelta`, a sua ISO original limpa americana (`SLUS-20169`) e defina o nome da ISO traduzida de saída.
 4. Clique em **Apply patch**.
