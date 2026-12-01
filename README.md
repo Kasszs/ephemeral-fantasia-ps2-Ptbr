@@ -4,7 +4,7 @@ Projeto de tradução completa e ferramentas de romhacking para o clássico cult
 
 ---
 
-## 🎮 Sobre o Jogo
+## Sobre o Jogo
 
 *Ephemeral Fantasia* é um RPG único que combina exploração musical, combate por turnos e uma mecânica central de **Loop Temporal de 7 Dias**:
 
@@ -14,34 +14,31 @@ Cada habitante da ilha possui rotinas horárias próprias ao longo dos sete dias
 
 ---
 
-## 📊 Status da Tradução
+## Status da Tradução
 
-| Componente | Progresso | Detalhes |
-| :--- | :---: | :--- |
-| **Textos dos Diálogos** | 100% | Todos os 868 scripts e mais de 43.000 falas traduzidos. |
-| **Menus e Interface** | 100% | Telas de combate, opções, status, lojas e telas de salvamento. |
-| **Itens e Equipamentos** | 100% | 148 itens consumíveis, armas e acessórios. |
-| **Bestiário de Monstros** | 100% | 160 monstros e chefes com nomes descritivos sem truncamentos. |
-| **Gráficos e Texturas** | 100% | Menus de combate, minimapas, bússolas e telas de configuração (TIM2). |
-| **Fontes e Acentuação** | 100% | Fonte proporcional (VWF) com acentuação completa em português (á, é, í, ó, ú, â, ê, ô, ã, õ, ç). |
-| **Revisão e Testes em Jogo** | 🟡 Playtest | Testes práticos no emulador PCSX2 e em hardware real. |
+| Componente | Progresso |
+| :--- | :---: |
+| **Diálogos e História** | 100% |
+| **Menus e Interface** | 100% |
+| **Itens, Magias e Habilidades** | 100% |
+| **Bestiário** | 100% |
+| **Gráficos, Mapas e Fontes** | 100% |
+| **Revisão em Jogo** | Em andamento (Beta) |
 
 ---
 
-## 💿 Informações da ROM Recomendada
+## Informações da ROM Recomendada
 
 Para aplicar o patch e compilar a imagem traduzida, utilize uma cópia limpa da ISO americana original:
 
 * **Jogo:** Ephemeral Fantasia (USA)
 * **Código do Disco:** `SLUS-20169`
 * **Formato:** Imagem ISO de DVD-ROM
-* **Tamanho exato:** `1.491.238.912 bytes` (728.144 setores de 2.048 bytes)
-* **Setor LBA de DATA6_US.BIN:** `386669` (offset `0x2F326800`)
-* **Setor LBA de SLUS_201.69:** `565` (offset `0x11A800`)
+* **Tamanho exato:** `1.491.238.912 bytes`
 
 ---
 
-## 🛠️ Engenharia Reversa e Detalhes Técnicos
+## Engenharia Reversa e Detalhes Técnicos
 
 A tradução deste jogo envolveu o desenvolvimento de ferramentas próprias para desvendar os formatos da Konami no PS2:
 
@@ -55,7 +52,7 @@ Para mais detalhes sobre os formatos binários, consulte a [**Documentação Té
 
 ---
 
-## 🚀 Como Aplicar o Patch / Gerar a ISO Traduzida
+## Como Aplicar o Patch / Gerar a ISO Traduzida
 
 ### Método 1: Direto via Patch xdelta (Mais rápido e simples)
 
@@ -99,7 +96,7 @@ O script criará automaticamente um backup da imagem original e injetará os scr
 
 ---
 
-## 👥 Créditos e Ferramentas
+## Créditos e Ferramentas
 
 * **Romhacking, Ferramentas e Tradução:** Kasszs
 * **Ferramentas Utilizadas:** PCSX2, Ghidra, HxD, Python 3, Pillow, PyQt.

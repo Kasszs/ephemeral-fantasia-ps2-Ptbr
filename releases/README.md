@@ -4,7 +4,7 @@ Patch de tradução em formato **xdelta** para o jogo **Ephemeral Fantasia** (Pl
 
 ---
 
-## 📦 Arquivo do Patch
+## Arquivo do Patch
 
 * **Nome do arquivo:** `Ephemeral_Fantasia_PTBR_Beta_v0.9.1.xdelta`
 * **Tamanho do patch:** `1.501.659 bytes` (~1,43 MB)
@@ -13,7 +13,7 @@ Patch de tradução em formato **xdelta** para o jogo **Ephemeral Fantasia** (Pl
 
 ---
 
-## 🔍 Informações da Imagem ISO
+## Informações da Imagem ISO
 
 Este patch foi gerado e deve ser aplicado **exclusivamente** sobre a cópia limpa e intocada da ISO americana original (padrão Redump):
 
@@ -25,11 +25,11 @@ Este patch foi gerado e deve ser aplicado **exclusivamente** sobre a cópia limp
 | **MD5** | `7EC41E4F8F7E6CD21E2D7C19649311EB` | `C1D4842D2F0CB04D94AC8319E1D7F130` |
 | **SHA-1** | `EE5918098409678017F34879B0519CD5A65AA766` | `A2E8C0E3929AE06B6A76CD245F0712301528C7EA` |
 
-> ⚠️ **Atenção:** Se o hash da sua ISO original for diferente do listado acima, o aplicador acusará erro de soma de verificação (checksum mismatch) ou gerará uma imagem corrompida.
+> **Atenção:** Se o hash da sua ISO original for diferente do listado acima, o aplicador acusará erro de soma de verificação (checksum mismatch) ou gerará uma imagem corrompida.
 
 ---
 
-## 🛠️ Como Aplicar o Patch
+## Como Aplicar o Patch
 
 ### Método 1: No Windows com xdeltaUI (Recomendado)
 
@@ -62,7 +62,7 @@ xdelta3 -d -s "Ephemeral Fantasia (USA).iso" "Ephemeral_Fantasia_PTBR_Beta_v0.9.
 
 ---
 
-## 🎮 Compatibilidade e Execução
+## Compatibilidade e Execução
 
 A ISO traduzida resultante é 100% compatível com:
 * **PCSX2:** Compatibilidade total (versões estáveis e nightly).
@@ -70,7 +70,7 @@ A ISO traduzida resultante é 100% compatível com:
 
 ---
 
-## 📌 Status da Versão Beta
+## Status da Versão Beta
 
 ### O que está concluído e funcional nesta versão:
 * **Textos de Diálogos:** 100% dos 868 arquivos de scripts (`DATA6_US.BIN`) traduzidos para o português do Brasil.
