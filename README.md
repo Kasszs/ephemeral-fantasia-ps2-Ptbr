@@ -20,7 +20,7 @@ Cada habitante da ilha possui rotinas horárias próprias ao longo dos sete dias
 | :--- | :---: | :--- |
 | **Textos dos Diálogos** | 100% | Todos os 868 scripts e mais de 43.000 falas traduzidos. |
 | **Menus e Interface** | 100% | Telas de combate, opções, status, lojas e telas de salvamento. |
-| **Itens e Equipamentos** | 100% | 148 itens consumíveis, armas e acessórios (incluindo a clássica *Poção Fênix*). |
+| **Itens e Equipamentos** | 100% | 148 itens consumíveis, armas e acessórios. |
 | **Bestiário de Monstros** | 100% | 160 monstros e chefes com nomes descritivos sem truncamentos. |
 | **Gráficos e Texturas** | 100% | Menus de combate, minimapas, bússolas e telas de configuração (TIM2). |
 | **Fontes e Acentuação** | 100% | Fonte proporcional (VWF) com acentuação completa em português (á, é, í, ó, ú, â, ê, ô, ã, õ, ç). |
@@ -46,13 +46,12 @@ Para aplicar o patch e compilar a imagem traduzida, utilize uma cópia limpa da 
 A tradução deste jogo envolveu o desenvolvimento de ferramentas próprias para desvendar os formatos da Konami no PS2:
 
 1. **O Container RHZ (`DATA6_US.BIN`):** Pacote com 868 scripts de diálogos empacotados em setores de 2KB. O arquivo recompilado mantém estritamente os 57.094.144 bytes originais para não deslocar outros arquivos na ISO.
-2. **Scripts de Cena (`.SCR`):** Formato binário proprietário com cabeçalho de 44 bytes, tabelas de ponteiros relativos e blocos de comandos de cores hexadecimais (` c`). O projeto possui proteção de cauda binária 3D para evitar que a expansão de textos desloque os waypoints de cutscenes (prevenindo travamentos com tela de loading infinita).
+2. **Scripts de Cena (`.SCR`):** Formato binário proprietário com cabeçalho de 44 bytes, tabelas de ponteiros relativos e blocos de comandos de cores hexadecimais (` c`). A estrutura binária das cenas é preservada integralmente durante a recompilação.
 3. **Executável (`SLUS_201.69`):** Contém strings de tamanho fixo em memória para menus, habilidades, itens e bestiário completo.
 4. **Sistema de Fontes e Largura Proporcional (VWF):** Fonte acentuada desenhada para o português com balanceamento de largura para evitar quebras anormais nas caixas de diálogo.
 5. **Texturas TIM2:** Extração, desentrelaçamento de memória de vídeo do Graphics Synthesizer (*unswizzling*), edição gráfica e reempacotamento.
 
-Para mais detalhes sobre os formatos binários, consulte a [**Documentação Técnica de Formatos**](docs/FORMATOS.md).  
-Para detalhes sobre os personagens e vocabulário da ilha, consulte o [**Guia de Personagens**](docs/PERSONAGENS.md).
+Para mais detalhes sobre os formatos binários, consulte a [**Documentação Técnica de Formatos**](docs/FORMATOS.md).
 
 ---
 

@@ -79,13 +79,12 @@ A ISO traduzida resultante é 100% compatível com:
 * **Bestiário de Monstros:** Todos os 160 monstros e chefes traduzidos e ajustados.
 * **Fontes e Tipografia:** Fonte de largura proporcional (VWF) com acentuação completa em português (á, é, í, ó, ú, â, ê, ô, ã, õ, ç).
 * **Gráficos e Texturas:** Menus de combate, minimapas, bússolas de campo e de mapa múndi.
-* **Tela de Carregamento (Loading):** Adaptação gráfica da palavra `CARREGANDO` integrada com rotina MIPS em tempo de execução para manter o relógio animado no "O" final.
-* **Proteção de Cauda 3D:** Calibração de coordenadas e waypoints em todas as cutscenes do jogo para evitar travamentos ou telas pretas.
+* **Tela de Carregamento:** Adaptação gráfica da palavra `CARREGANDO` mantendo a animação original do relógio.
 
 ### Novidades da versão Beta v0.9.1:
-* **Menus e HUD:** Tradução de `PAUSA` no menu de pausa, botões `LIG`/`DES`, `HP` → `PV`, `AP` → `PA`, `Rely` → `Confiança` (com reposicionamento do valor `100` em MIPS) e `TYPE-A..D` → `TIPO-A..D` no minigame musical.
-* **Terminologia e Diálogos:** Padronização de `Death Hiyoko` → `Hiyoko Mortal` e `D.H.` → `H.M.` no executável (`SLUS_201.69`) e nos 867 scripts atualizados (`DATA6_US.BIN`), além de correções de sobreposição de strings em `SLUS_201.69` (`Centauro` e `Querubim`).
-* **Mapas:** Atualização do mapa-múndi geral e restauração do marcador vermelho da Pousada no minimapa `B04` preservando os rótulos em português.
+* **Menus e HUD:** Tradução de `PAUSA` no menu de pausa, botões `LIG`/`DES`, `HP` → `PV`, `AP` → `PA`, `Rely` → `Confiança` (com ajuste de posicionamento na tela) e `TYPE-A..D` → `TIPO-A..D` no minigame musical.
+* **Terminologia e Diálogos:** Padronização de `Death Hiyoko` → `Hiyoko Mortal` e `D.H.` → `H.M.` nos menus e diálogos, além de correções de texto em descrições de itens e habilidades.
+* **Mapas:** Atualização do mapa-múndi geral e restauração do marcador vermelho da Pousada no minimapa preservando os rótulos em português.
 
 ### O que define esta versão como **Beta**:
 * *Ephemeral Fantasia* é um jogo extenso e não-linear com mecânicas de loop temporal de 7 dias, no qual eventos ocorrem em horários específicos para dezenas de NPCs independentes.
@@ -93,7 +92,7 @@ A ISO traduzida resultante é 100% compatível com:
 * **Fase de Playtest comunitário:** Esta versão é disponibilizada para que jogadores possam vivenciar a história do início ao fim em português e ajudar a identificar qualquer anomalia.
 
 ### Como Reportar Problemas:
-Se encontrar qualquer texto com quebra de linha estranha, travamento em cutscene ou erro de digitação, abra uma **Issue** no repositório GitHub com:
+Se encontrar qualquer texto com quebra de linha estranha, problema de exibição ou erro de digitação, abra uma **Issue** no repositório GitHub com:
 1. Dia do ciclo (ex: Dia 2, 14:00) e local onde ocorreu.
 2. Nome dos personagens envolvidos.
 3. Captura de tela do momento exato (se possível).
