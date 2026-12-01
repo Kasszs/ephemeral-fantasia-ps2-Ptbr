@@ -72,24 +72,20 @@ A ISO traduzida resultante é 100% compatível com:
 
 ## Status da Versão Beta
 
-### O que está concluído e funcional nesta versão:
-* **Textos de Diálogos:** 100% dos 868 arquivos de scripts (`DATA6_US.BIN`) traduzidos para o português do Brasil.
-* **Menus e Interfaces:** Menus principais, opções de combate, status de personagens, telas de salvamento e configuração no executável `SLUS_201.69`.
-* **Itens e Equipamentos:** Todos os 148 itens, armas e acessórios revisados.
-* **Bestiário de Monstros:** Todos os 160 monstros e chefes traduzidos e ajustados.
-* **Fontes e Tipografia:** Fonte de largura proporcional (VWF) com acentuação completa em português (á, é, í, ó, ú, â, ê, ô, ã, õ, ç).
-* **Gráficos e Texturas:** Menus de combate, minimapas, bússolas de campo e de mapa múndi.
-* **Tela de Carregamento:** Adaptação gráfica da palavra `CARREGANDO` mantendo a animação original do relógio.
+### O que está incluído:
+* **Diálogos e História:** Todos os diálogos e eventos principais traduzidos para o português do Brasil.
+* **Menus e Interface:** Menus principais, combate, status, lojas, salvamento e configurações.
+* **Itens, Habilidades e Bestiário:** Todos os itens, equipamentos, magias e monstros traduzidos.
+* **Fontes e Gráficos:** Fonte com acentuação completa em português, menus, mapas, bússolas e tela de carregamento traduzidos.
 
 ### Novidades da versão Beta v0.9.1:
-* **Menus e HUD:** Tradução de `PAUSA` no menu de pausa, botões `LIG`/`DES`, `HP` → `PV`, `AP` → `PA`, `Rely` → `Confiança` (com ajuste de posicionamento na tela) e `TYPE-A..D` → `TIPO-A..D` no minigame musical.
-* **Terminologia e Diálogos:** Padronização de `Death Hiyoko` → `Hiyoko Mortal` e `D.H.` → `H.M.` nos menus e diálogos, além de correções de texto em descrições de itens e habilidades.
-* **Mapas:** Atualização do mapa-múndi geral e restauração do marcador vermelho da Pousada no minimapa preservando os rótulos em português.
+* **Menus e HUD:** Tradução de `PAUSA`, `LIG`/`DES`, `HP` → `PV`, `AP` → `PA`, `Rely` → `Confiança` e `TYPE` → `TIPO` no minigame musical.
+* **Terminologia:** Padronização de `Death Hiyoko` → `Hiyoko Mortal` e `D.H.` → `H.M.`, além de ajustes em descrições de itens e habilidades.
+* **Mapas:** Atualização do mapa-múndi e restauração do marcador da Pousada no minimapa.
 
-### O que define esta versão como **Beta**:
-* *Ephemeral Fantasia* é um jogo extenso e não-linear com mecânicas de loop temporal de 7 dias, no qual eventos ocorrem em horários específicos para dezenas de NPCs independentes.
-* Podem existir pequenos ajustes contextuais pendentes, nuances de tom em falas específicas ou erros de digitação pontuais que só aparecem em sequências e rotas alternativas raras.
-* **Fase de Playtest comunitário:** Esta versão é disponibilizada para que jogadores possam vivenciar a história do início ao fim em português e ajudar a identificar qualquer anomalia.
+### Por que ainda é Beta?
+* Por ser um RPG extenso e não-linear com eventos em horários específicos ao longo do ciclo de 7 dias, ainda podem existir pequenos ajustes de texto ou erros pontuais em rotas alternativas.
+* **Playtest:** Esta versão permite jogar do início ao fim em português e ajuda a identificar eventuais ajustes finais.
 
 ### Como Reportar Problemas:
 Se encontrar qualquer texto com quebra de linha estranha, problema de exibição ou erro de digitação, abra uma **Issue** no repositório GitHub com:
